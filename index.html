@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="zeena">
+    <meta name="keywords" content="zeena">
+    <meta name="author" content="zeena">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zeena</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <h1>zeena</h1>
+    <h6>Last updated: November 16th 2025</h6>
+    <div class="buttons">
+        <a class="btn" href="subpages/about.html">About</a>
+        <a class="btn" href="subpages/socials.html">Socials</a>
+        <a class="btn" href="subpages/works.html">Works</a>
+        <a class="btn" href="subpages/updates.html">Updates</a>
+    </div>
+    <div class="ThemeChanger">
+        <button class="btn" id="WOB" onclick="
+            let main_color = '#000';
+            let accent_color = '#FFF ';
+            document.documentElement.style.setProperty('--main-color', main_color);
+            document.documentElement.style.setProperty('--accent-color', accent_color);
+        ">WOB</button>
+
+        <button class="btn" id="Strawberry" onclick="
+            main_color = '#e53c58';
+            accent_color = '#f37f83';
+            document.documentElement.style.setProperty('--main-color', main_color);
+            document.documentElement.style.setProperty('--accent-color', accent_color);
+        ">Strawberry</button>
+    
+        <button class="btn" id="Olivia" onclick="
+            main_color = '#deaf9d';
+            accent_color = '#4e3e3e';
+            document.documentElement.style.setProperty('--main-color', main_color);
+            document.documentElement.style.setProperty('--accent-color', accent_color);
+        ">Olivia</button>
+
+        <button class="btn" id="Cinnabar" onclick="
+            main_color = '#ff6f61';
+            accent_color = '#d72631';
+            document.documentElement.style.setProperty('--main-color', main_color);
+            document.documentElement.style.setProperty('--accent-color', accent_color);
+            ">Cinnabar</button>
+            
+        <button class="btn" id="BOW" onclick="
+            main_color = '#FFF';
+            accent_color = '#000';
+            document.documentElement.style.setProperty('--main-color', main_color);
+            document.documentElement.style.setProperty('--accent-color', accent_color);
+        ">BOW</button>
+    </div>
+    <!-- This is a comment and will not be executed -->
+</body>
+</html>
